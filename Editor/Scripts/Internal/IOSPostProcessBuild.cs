@@ -18,6 +18,7 @@
 // </copyright>
 //-----------------------------------------------------------------------
 
+#if UNITY_IOS
 namespace Google.XR.ARCoreExtensions.Editor.Internal
 {
     using Google.XR.ARCoreExtensions.Internal;
@@ -97,3 +98,4 @@ namespace Google.XR.ARCoreExtensions.Editor.Internal
         }
     }
 }
+#endif
